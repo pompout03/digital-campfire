@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Digital Campfire</title>
+	<link rel="icon" href="assets/icons/campfire-icon.svg">
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+	<div id="campfire-wrap">
+		<header>
+			<img src="assets/icons/campfire-icon.svg" alt="campfire" class="icon">
+			<h1>Digital Campfire</h1>
+		</header>
+
+		<main>
+			<section id="messages" class="messages"></section>
+			<form id="message-form" class="message-form">
+				<input id="username" placeholder="Your name" maxlength="32" />
+				<input id="message-input" placeholder="Share something cozy..." autocomplete="off" />
+				<button type="submit">Send</button>
+			</form>
+		</main>
+
+		<footer>
+			<button id="toggle-sound">Toggle Fire Sound</button>
+			<span id="prompt" class="prompt"></span>
+		</footer>
+	</div>
+
+	<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.3/howler.min.js"></script>
+	<script src="js/ambient-sound.js"></script>
+	<script src="js/socket-client.js"></script>
+	<script src="js/app.js"></script>
+</body>
+</html>

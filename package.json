@@ -1,0 +1,19 @@
+{
+  "name": "digital-campfire",
+  "version": "0.1.0",
+  "description": "Cozy chat around a digital campfire (Express + Socket.io + Howler)",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
